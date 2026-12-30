@@ -19,7 +19,7 @@ export default function Experience() {
       <div className="record">
         <h2>8 years in practice</h2>
         <p className="big">Criminal and civil matters, in district courts and high courts.</p>
-        <p className="big">Over 500 cases handled, from minor offences to complex litigation.</p>
+        <p className="big">200+ cases handled, from minor offences to complex litigation.</p>
       </div>
     </section>
   )
