@@ -24,7 +24,7 @@ export default function Services({ onAsk }) {
         {services.map((s, i) => (
           <article key={s.tab} className={`divider${s.ink === '#fff' ? ' dark' : ''}`} style={{ '--i': i, '--c': s.colour, '--t': s.ink }}>
             <a className="tab" href="#services" onClick={(e) => pullOut(e, i)}>{s.tab}</a>
-            <div className="sec">
+            <div className={`sec${s.items.length > 6 ? ' many' : ''}`}>
               <h3>{s.title}</h3>
               <div>
                 <p>{s.text}</p>

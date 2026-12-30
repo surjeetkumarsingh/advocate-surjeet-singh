@@ -17,7 +17,7 @@ export default function Experience() {
         <img className="mono" src={room} alt="" />
       </div>
       <div className="record">
-        <h2>More than 15 years in practice</h2>
+        <h2>8 years in practice</h2>
         <p className="big">Criminal and civil matters, in district courts and high courts.</p>
         <p className="big">Over 500 cases handled, from minor offences to complex litigation.</p>
       </div>

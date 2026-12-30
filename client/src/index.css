@@ -278,6 +278,18 @@ footer button { background: none; border: 0; text-decoration: underline; text-un
   .sec ul { font-size: 1.45rem; }
   .sec li { padding: 7px 0 3px; }
 }
+/* long lists of case types run in two columns so the panel still fits */
+.sec.many { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.sec.many ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(16px, 3vw, 48px); font-size: clamp(1.5rem, min(2.1vw, 4svh), 2.2rem); }
+@media (max-width: 860px) {
+  .sec.many { grid-template-columns: minmax(0, 1fr); }
+  .sec.many ul { font-size: clamp(1.15rem, 4.9vw, 1.9rem); }
+  .sec.many li { padding: 8px 0 4px; }
+}
+@media (max-width: 860px) and (max-height: 760px) {
+  .sec.many ul { font-size: clamp(1.1rem, 4.8vw, 1.5rem); }
+  .sec.many li { padding: 5px 0 2px; }
+}
 /* too short to stack at all: let the panels simply follow one another */
 @media (max-height: 600px) { .divider { position: relative; top: 0; } }
 /* phones held sideways: open like a book, with the text cut to what fits */
